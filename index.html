@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veloura — Modern Indian, Evening Table</title>
+<meta name="description" content="Veloura is a modern Indian restaurant built around a wood-fired tandoor and a spice route menu. Reserve your table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Curtain reveal -->
+<div class="curtain" aria-hidden="true">
+  <div class="curtain-panel curtain-left"></div>
+  <div class="curtain-panel curtain-right"></div>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="brand">Veloura</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#philosophy">Philosophy</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Room</a>
+      <a href="#reserve">Reserve</a>
+    </nav>
+    <a href="#reserve" class="btn btn-ghost header-cta">Reserve a table</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <p class="eyebrow reveal-in">Est. 2016 · Modern Indian · Evening service only</p>
+    <h1 class="hero-title reveal-in">
+      <span class="hero-title-line">The spice route,</span>
+      <span class="hero-title-line hero-title-em">set at your table</span>
+    </h1>
+    <p class="hero-sub reveal-in">Veloura seats twenty-eight a night around a wood-fired tandoor. Recipes carried from Punjab, Hyderabad, Kashmir and Lucknow, cooked the way they were at home, plated the way we like them here.</p>
+    <div class="hero-actions reveal-in">
+      <a href="#reserve" class="btn btn-primary">Reserve a table</a>
+      <a href="#menu" class="btn btn-text">See tonight's menu <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <span></span>
+      <p>Scroll</p>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="philosophy" id="philosophy">
+    <div class="philosophy-inner">
+      <div class="philosophy-copy">
+        <p class="section-eyebrow reveal-up">Philosophy</p>
+        <h2 class="section-title reveal-up">One tandoor, four regions, no shortcuts.</h2>
+        <p class="reveal-up">Chef Ananya Rao trained in the kitchens of Amritsar and Hyderabad before opening Veloura. Every gravy starts from scratch, every spice is roasted and ground the same morning, and the tandoor stays lit from noon to close. Nothing is plated until it has a reason to be there.</p>
+        <p class="reveal-up">The dining room holds seven tables. Rice is finished to order, bread comes straight off the tandoor wall, and the kitchen is close enough that you'll hear it.</p>
+        <div class="philosophy-stats reveal-up">
+          <div class="stat">
+            <span class="stat-num">28</span>
+            <span class="stat-label">Seats per service</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">14</span>
+            <span class="stat-label">Spices ground daily</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Regions on the menu</span>
+          </div>
+        </div>
+      </div>
+      <div class="philosophy-art reveal-scale" aria-hidden="true">
+        <svg viewBox="0 0 420 520" class="linework">
+          <ellipse cx="210" cy="430" rx="150" ry="18" class="lw-shadow"/>
+          <ellipse cx="210" cy="150" rx="120" ry="34" class="lw-line"/>
+          <path d="M90 150 L100 330 Q210 380 320 330 L330 150" class="lw-line"/>
+          <ellipse cx="210" cy="330" rx="110" ry="26" class="lw-line"/>
+          <line x1="205" y1="60" x2="205" y2="150" class="lw-stem"/>
+          <path d="M205 60 C 170 40, 165 10, 195 4 C 210 22, 205 45, 205 60 Z" class="lw-leaf"/>
+          <circle cx="210" cy="150" r="60" class="lw-rim"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <p class="section-eyebrow reveal-up center">From the Tandoor & Kitchen</p>
+    <h2 class="section-title center reveal-up">The Menu</h2>
+    <p class="menu-intro reveal-up center">Recipes carried from four regions of India. Everything is made to order — a little patience makes it worth the wait.</p>
+
+    <div class="menu-category reveal-up">
+      <div class="menu-category-head">
+        <span class="menu-category-num">I</span>
+        <h3>Starters</h3>
+      </div>
+      <div class="dish-grid">
+        <article class="dish-card">
+          <div class="dish-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Paneer%20Tikka%20Kabab.JPG" alt="Tandoori paneer tikka skewers, charred and served with mint chutney" loading="lazy" onerror="this.closest('.dish-photo').classList.add('img-fallback')">
+          </div>
+          <div class="dish-info">
+            <div class="dish-title-row">
+              <h4>Tandoori Paneer Tikka</h4>
+              <span class="dish-price">₹249</span>
+            </div>
+            <p>Cottage cheese marinated in yoghurt and Kashmiri chilli, charred in the tandoor.</p>
+            <span class="dish-tag">Vegetarian</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mutton%20Seekh%20Kabab.JPG" alt="Mutton seekh kebab, grilled minced lamb skewers" loading="lazy" onerror="this.closest('.dish-photo').classList.add('img-fallback')">
+          </div>
+          <div class="dish-info">
+            <div class="dish-title-row">
+              <h4>Lucknowi Seekh Kebab</h4>
+              <span class="dish-price">₹289</span>
+            </div>
+            <p>Hand-minced lamb, hand-pounded spice, molded onto skewers and grilled over coal.</p>
+            <span class="dish-tag">Lamb</span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="menu-category reveal-up">
+      <div class="menu-category-head">
+        <span class="menu-category-num">II</span>
+        <h3>Mains</h3>
+      </div>
+      <div class="dish-grid">
+        <article class="dish-card">
+          <div class="dish-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/2020-02-22%2020%2057%2016%20Butter%20chicken%20in%20tomato%20sauce%20with%20fenugreek%20at%20Karma%20Modern%20Indian%20in%20Washington%2C%20D.C.jpg" alt="Butter chicken, murgh makhani, in a creamy tomato gravy" loading="lazy" onerror="this.closest('.dish-photo').classList.add('img-fallback')">
+          </div>
+          <div class="dish-info">
+            <div class="dish-title-row">
+              <h4>Butter Chicken <span class="dish-title-sub">Murgh Makhani</span></h4>
+              <span class="dish-price">₹329</span>
+            </div>
+            <p>Tandoor-roasted chicken finished in a butter and tomato gravy, touched with fenugreek.</p>
+            <span class="dish-tag">Signature</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dal%20Makhani%2001.jpg" alt="Dal makhani, slow-cooked black lentils with butter and cream" loading="lazy" onerror="this.closest('.dish-photo').classList.add('img-fallback')">
+          </div>
+          <div class="dish-info">
+            <div class="dish-title-row">
+              <h4>Dal Makhani</h4>
+              <span class="dish-price">₹169</span>
+            </div>
+            <p>Black lentils and kidney beans, simmered overnight with butter, cream and slow heat.</p>
+            <span class="dish-tag">Vegetarian</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rogan%20Josh.JPG" alt="Kashmiri lamb rogan josh curry" loading="lazy" onerror="this.closest('.dish-photo').classList.add('img-fallback')">
+          </div>
+          <div class="dish-info">
+            <div class="dish-title-row">
+              <h4>Kashmiri Rogan Josh</h4>
+              <span class="dish-price">₹219</span>
+            </div>
+            <p>Lamb braised low with Kashmiri chilli and fennel until it gives at the fork.</p>
+            <span class="dish-tag">Lamb</span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="menu-category reveal-up">
+      <div class="menu-category-head">
+        <span class="menu-category-num">III</span>
+        <h3>Rice & Bread</h3>
+      </div>
+      <div class="dish-grid">
+        <article class="dish-card">
+          <div class="dish-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chicken%20Hyderabadi%20Biryani.JPG" alt="Hyderabadi chicken biryani, layered rice and meat" loading="lazy" onerror="this.closest('.dish-photo').classList.add('img-fallback')">
+          </div>
+          <div class="dish-info">
+            <div class="dish-title-row">
+              <h4>Hyderabadi Biryani</h4>
+              <span class="dish-price">₹299</span>
+            </div>
+            <p>Basmati and chicken layered and sealed to steam together, opened tableside.</p>
+            <span class="dish-tag">Signature</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <div class="dish-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Garlic%20Naan.JPG" alt="Garlic naan bread fresh from the tandoor" loading="lazy" onerror="this.closest('.dish-photo').classList.add('img-fallback')">
+          </div>
+          <div class="dish-info">
+            <div class="dish-title-row">
+              <h4>Garlic Naan</h4>
+              <span class="dish-price">₹59</span>
+            </div>
+            <p>Stretched by hand and baked onto the tandoor wall, brushed with garlic butter.</p>
+            <span class="dish-tag">Vegetarian</span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="menu-category reveal-up">
+      <div class="menu-category-head">
+        <span class="menu-category-num">IV</span>
+        <h3>Sweet Endings</h3>
+      </div>
+      <div class="dish-grid dish-grid-single">
+        <article class="dish-card">
+          <div class="dish-photo">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gulab%20Jamun%20Delhi.JPG" alt="Gulab jamun, fried milk dumplings in rose-cardamom syrup" loading="lazy" onerror="this.closest('.dish-photo').classList.add('img-fallback')">
+          </div>
+          <div class="dish-info">
+            <div class="dish-title-row">
+              <h4>Gulab Jamun</h4>
+              <span class="dish-price">₹89</span>
+            </div>
+            <p>Warm milk dumplings soaked in rose and cardamom syrup, served with a scoop of kulfi.</p>
+            <span class="dish-tag">Vegetarian</span>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <p class="menu-note center reveal-up">Vegan and gluten-free versions of most dishes available on request. All dishes prepared fresh — please allow extra time for the tandoor.</p>
+  </section>
+
+  <!-- GALLERY / ROOM -->
+  <section class="gallery" id="gallery">
+    <p class="section-eyebrow reveal-up center">The Room</p>
+    <h2 class="section-title center reveal-up">Seven tables, one kitchen, no separation</h2>
+
+    <div class="gallery-grid">
+      <div class="gallery-card gallery-card-lg reveal-up" style="--tint:#B8935A;">
+        <svg viewBox="0 0 400 300" class="scene">
+          <rect width="400" height="300" class="scene-bg"/>
+          <ellipse cx="200" cy="220" rx="150" ry="16" class="scene-shadow"/>
+          <rect x="60" y="120" width="280" height="10" rx="5" class="scene-line"/>
+          <circle cx="120" cy="150" r="34" class="scene-fill"/>
+          <circle cx="280" cy="150" r="34" class="scene-fill"/>
+          <line x1="120" y1="184" x2="120" y2="220" class="scene-stem"/>
+          <line x1="280" y1="184" x2="280" y2="220" class="scene-stem"/>
+          <path d="M200 90 L200 60 M188 60 Q200 40 212 60" class="scene-line"/>
+        </svg>
+        <p class="gallery-caption">The tandoor — clay-fired, lit from noon to close</p>
+      </div>
+      <div class="gallery-card reveal-up" style="--tint:#C77B6C;">
+        <svg viewBox="0 0 400 400" class="scene">
+          <rect width="400" height="400" class="scene-bg"/>
+          <path d="M200 90 C 150 90 140 150 140 190 C 140 250 170 280 200 320 C 230 280 260 250 260 190 C 260 150 250 90 200 90 Z" class="scene-fill"/>
+          <line x1="200" y1="320" x2="200" y2="360" class="scene-stem"/>
+          <line x1="170" y1="360" x2="230" y2="360" class="scene-stem"/>
+        </svg>
+        <p class="gallery-caption">Copper handi, hand-hammered, one per table</p>
+      </div>
+      <div class="gallery-card reveal-up" style="--tint:#7C9E86;">
+        <svg viewBox="0 0 400 400" class="scene">
+          <rect width="400" height="400" class="scene-bg"/>
+          <circle cx="200" cy="190" r="120" class="scene-line"/>
+          <circle cx="200" cy="190" r="86" class="scene-fill"/>
+          <circle cx="200" cy="190" r="8" class="scene-shadow"/>
+        </svg>
+        <p class="gallery-caption">Thali plate, hand-thrown, ash glaze</p>
+      </div>
+      <div class="gallery-card gallery-card-lg reveal-up" style="--tint:#B8935A;">
+        <svg viewBox="0 0 400 300" class="scene">
+          <rect width="400" height="300" class="scene-bg"/>
+          <rect x="40" y="40" width="320" height="220" rx="4" class="scene-line"/>
+          <line x1="70" y1="90" x2="330" y2="90" class="scene-stem"/>
+          <line x1="70" y1="140" x2="300" y2="140" class="scene-stem"/>
+          <line x1="70" y1="190" x2="310" y2="190" class="scene-stem"/>
+          <text x="70" y="235" class="scene-text">14 spices</text>
+        </svg>
+        <p class="gallery-caption">The spice box — ground fresh, every morning</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section class="reserve" id="reserve">
+    <div class="reserve-inner">
+      <div class="reserve-copy">
+        <p class="section-eyebrow reveal-up">Reservations</p>
+        <h2 class="section-title reveal-up">Twenty-eight seats. Two sittings. Book ahead.</h2>
+        <p class="reveal-up">Seatings run at 6:00pm and 8:45pm, Tuesday through Saturday. Tables are held for fifteen minutes past reservation time.</p>
+        <ul class="reserve-facts reveal-up">
+          <li><span>Hours</span>Tue–Sat, 6:00pm – 11:00pm</li>
+          <li><span>Location</span>14 Main Road, Pallikaranai, Chennai 600100</li>
+          <li><span>Contact</span>table@veloura.example</li>
+        </ul>
+      </div>
+
+      <form class="reserve-form reveal-up" id="reserveForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <span class="field-error" id="err-name"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <span class="field-error" id="err-email"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+            <span class="field-error" id="err-date"></span>
+          </div>
+          <div class="field">
+            <label for="time">Seating</label>
+            <select id="time" name="time" required>
+              <option value="">Choose a seating</option>
+              <option value="18:00">6:00pm</option>
+              <option value="20:45">8:45pm</option>
+            </select>
+            <span class="field-error" id="err-time"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests" required>
+              <option value="">Party size</option>
+              <option>1</option><option>2</option><option>3</option>
+              <option>4</option><option>5</option><option>6</option>
+            </select>
+            <span class="field-error" id="err-guests"></span>
+          </div>
+          <div class="field">
+            <label for="notes">Notes <em>(optional)</em></label>
+            <input type="text" id="notes" name="notes" placeholder="Spice level, dietary needs, occasion...">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">
+          <span class="btn-label">Request table</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="footer-mark">Veloura</p>
+      <p class="footer-tag">Pallikaranai, Chennai 600100</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <p class="footer-head">Hours</p>
+        <p>Tue – Sat</p>
+        <p>6:00pm – 11:00pm</p>
+      </div>
+      <div>
+        <p class="footer-head">Contact</p>
+        <p>table@veloura.example</p>
+        <p>+91 80560 39784</p>
+      </div>
+      <div>
+        <p class="footer-head">Follow</p>
+        <p><a href="#">Instagram</a></p>
+        <p><a href="#">Journal</a></p>
+      </div>
+    </div>
+  </div>
+  <p class="footer-legal">© <span id="year"></span> Veloura. All appetites reserved.</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
